@@ -39,5 +39,6 @@ cd
 cd frappe-bench/
 bench new-app lib_man
 bench new-site hs.rai
+bench --site library.test install-app lib_man
 ```
 
