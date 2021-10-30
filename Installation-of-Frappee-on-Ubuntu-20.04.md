@@ -1,0 +1,2 @@
+If you don't have access to Ubuntu 20.04, then read [LinkToCome](PageWillBeAdded). After getting a access to freshly installed Ubuntu 20.04, follow  instructions from [https://larrydevops.com/erpnext/how-to-install-frappe-framework-bench-on-ubuntu-20-04-lts-focal-fossa/(https://larrydevops.com/erpnext/how-to-install-frappe-framework-bench-on-ubuntu-20-04-lts-focal-fossa/). Before proceeding with the installation, read below, and  keep in mind  while performing installation of Frappe,and come here again if needed.
+
