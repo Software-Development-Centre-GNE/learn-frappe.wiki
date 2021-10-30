@@ -1,6 +1,12 @@
-If you don't have access to Ubuntu 20.04, (Focal Fossa) then read [LinkToCome](PageWillBeAdded). After getting a access to freshly installed Ubuntu 20.04, follow  instructions from [https://larrydevops.com/erpnext/how-to-install-frappe-framework-bench-on-ubuntu-20-04-lts-focal-fossa/](https://larrydevops.com/erpnext/how-to-install-frappe-framework-bench-on-ubuntu-20-04-lts-focal-fossa/). Before proceeding with the installation, read below, and  keep in mind  while performing installation of Frappe,and come here again if needed.
+If you don't have access to Ubuntu 20.04, (Focal Fossa) then read [LinkToCome](PageWillBeAdded). After getting a access to freshly installed Ubuntu 20.04, follow  instructions from [https://larrydevops.com/erpnext/how-to-install-frappe-framework-bench-on-ubuntu-20-04-lts-focal-fossa/](https://larrydevops.com/erpnext/how-to-install-frappe-framework-bench-on-ubuntu-20-04-lts-focal-fossa/). Before proceeding with the installation, read below, and  keep in mind  while performing installation of Frappe, and come here again if needed.
 
-To add tips
+### Tips
+
+1. Go through all instructions, before executing any command. There might be some tip or advice or warning below command, you may be in trouble if you miss that.
+1. Make sure command is executive successfully. For that read the outcome of all results. If any issue found, solve that issue, before proceeding.
+1. In step `Secure your MariaDB Server` follow the base tutorial, and not the on-screen instructions. Don't keep `root` password blank, give it some strong value and remember it.
+1. For step `Install Node Version Manager (NVM)`, for us, .bashrc was updated so manual edit was not needed.
+1. Rather than closing of terminal window and open a new, do `source ~/.bashrc`. 
 
 ### Command log
 
